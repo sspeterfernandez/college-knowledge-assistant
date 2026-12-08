@@ -1,0 +1,22 @@
+# Python virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local vector databases
+college_db/
+data/chroma_db/
+
+# Model and temporary caches
+.cache/
+*.log
+
+# Environment secrets
+.env
+.streamlit/secrets.toml
+
+# IDE settings
+.vscode/
